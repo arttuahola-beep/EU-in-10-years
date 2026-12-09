@@ -1,15 +1,15 @@
 ---
-date: 2026-12-02
-horizon: 2036-12-02
+date: 2026-12-09
+horizon: 2036-12-09
 vision_revised: 2026-10-28
-headline: "Leaders fail on the budget, Spain's right wins a majority with Vox, and Moscow asks Europe for a negotiator's name"
-summary: "EU leaders end their budget summit without a deal and with 24 of 27 behind Ukraine's €45 billion loan, Spain's conservatives win a majority with the far-right Vox, gas storage falls to about 65 per cent as the cold sets in, Moscow says Europe has yet to name a negotiator, France enters a technical recession with the 49.3 in view, Belgium's coalition talks stall, Bulgaria prices its vote on sanctions, Britain and the EU haggle over tuition fees, and the vision is unchanged."
-source: updates/2026-12-02/update.md
+headline: "Le Pen courts Meloni and targets the budget, Moscow keeps Europe from the table, and Germany's gas store falls below half"
+summary: "Marine Le Pen meets Giorgia Meloni in Rome and seeks to delay the EU budget, Moscow uses a fake transcript to keep Europe out of the talks, Germany's gas storage falls below half full earlier than ever, France passes its first budget text by the 49.3, Spain's right drafts a coalition programme, Costa prepares a new budget draft that may drop the carbon levy, Bulgaria still holds the sanctions package, Belgium goes into conclave, and the vision is unchanged."
+source: updates/2026-12-09/update.md
 ---
 
 ## Vision for 2036
 
-This living baseline, last revised on 28 October 2026, is carried forward, not a prophecy. It pictures the European Union on 2 December 2036. The horizon moves with the publication date: always ten years on. Nothing here is the necessary path of European history.
+This living baseline, last revised on 28 October 2026, is carried forward, not a prophecy. It pictures the European Union on 9 December 2036. The horizon moves with the publication date: always ten years on. Nothing here is the necessary path of European history.
 
 ### Institutions and enlargement
 
