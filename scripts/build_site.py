@@ -1005,7 +1005,9 @@ h1 {
 }
 
 article h1 {
-  font-size: clamp(1.49rem, 4.03vw, 2.01rem);
+  font-size: clamp(1.2rem, 3.2vw, 1.5rem);
+  letter-spacing: -0.015em;
+  line-height: 1.28;
 }
 
 h2 {
