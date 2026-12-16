@@ -1,15 +1,15 @@
 ---
-date: 2026-12-09
-horizon: 2036-12-09
+date: 2026-12-16
+horizon: 2036-12-16
 vision_revised: 2026-10-28
-headline: "Le Pen courts Meloni and targets the budget, Moscow keeps Europe from the table, and Germany's gas store falls below half"
-summary: "Marine Le Pen meets Giorgia Meloni in Rome and seeks to delay the EU budget, Moscow uses a fake transcript to keep Europe out of the talks, Germany's gas storage falls below half full earlier than ever, France passes its first budget text by the 49.3, Spain's right drafts a coalition programme, Costa prepares a new budget draft that may drop the carbon levy, Bulgaria still holds the sanctions package, Belgium goes into conclave, and the vision is unchanged."
-source: updates/2026-12-09/update.md
+headline: "Spain's caretaker stops the budget summit, Belgium's government falls, and Europe asks for a seat Moscow will not give"
+summary: "Costa moves the budget and the Ukraine loan to January after Spain's caretaker says he cannot commit, De Wever's government resigns over its budget, Council and Parliament agree faster military mobility, the 22nd sanctions package passes with three-year renewal, Europe proposes talks while Moscow points to a format without it, Lecornu survives more censure votes with the National Rally's help, gas storage keeps falling, the EU–India trade deal is cleared for signing, and the vision is unchanged."
+source: updates/2026-12-16/update.md
 ---
 
 ## Vision for 2036
 
-This living baseline, last revised on 28 October 2026, is carried forward, not a prophecy. It pictures the European Union on 9 December 2036. The horizon moves with the publication date: always ten years on. Nothing here is the necessary path of European history.
+This living baseline, last revised on 28 October 2026, is carried forward, not a prophecy. It pictures the European Union on 16 December 2036. The horizon moves with the publication date: always ten years on. Nothing here is the necessary path of European history.
 
 ### Institutions and enlargement
 
