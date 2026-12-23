@@ -1,15 +1,15 @@
 ---
-date: 2026-12-16
-horizon: 2036-12-16
+date: 2026-12-23
+horizon: 2036-12-23
 vision_revised: 2026-10-28
-headline: "Spain's caretaker stops the budget summit, Belgium's government falls, and Europe asks for a seat Moscow will not give"
-summary: "Costa moves the budget and the Ukraine loan to January after Spain's caretaker says he cannot commit, De Wever's government resigns over its budget, Council and Parliament agree faster military mobility, the 22nd sanctions package passes with three-year renewal, Europe proposes talks while Moscow points to a format without it, Lecornu survives more censure votes with the National Rally's help, gas storage keeps falling, the EU–India trade deal is cleared for signing, and the vision is unchanged."
-source: updates/2026-12-16/update.md
+headline: "Brussels finishes its first Ukraine loan payout, Spain's PP and Vox divide parliament, and France passes a pre-election budget"
+summary: "The Commission completes the first €45 billion of its Ukraine loan while 2027 money waits for January, Spain's PP and Vox seal their first parliamentary pact, Belgium's caretaker government floats constitutional revision before elections, France passes its 2027 budget after surviving censure votes, European gas prices fall on record LNG arrivals even as storage drops to 54.9 per cent, Burnham insists Britain's Russia stance is unchanged, a brief Christmas truce looms without a European seat, and the vision is unchanged."
+source: updates/2026-12-23/update.md
 ---
 
 ## Vision for 2036
 
-This living baseline, last revised on 28 October 2026, is carried forward, not a prophecy. It pictures the European Union on 16 December 2036. The horizon moves with the publication date: always ten years on. Nothing here is the necessary path of European history.
+This living baseline, last revised on 28 October 2026, is carried forward, not a prophecy. It pictures the European Union on 23 December 2036. The horizon moves with the publication date: always ten years on. Nothing here is the necessary path of European history.
 
 ### Institutions and enlargement
 
